@@ -1,6 +1,6 @@
 module plandex-server
 
-go 1.21.3
+go 1.25.0
 
 require (
 	github.com/davecgh/go-spew v1.1.1
@@ -27,7 +27,7 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/tadvi/systray v0.0.0-20190226123456-11a2b8fa57af // indirect
 	go.uber.org/atomic v1.11.0 // indirect
-	golang.org/x/image v0.17.0 // indirect
+	golang.org/x/image v0.41.0 // indirect
 	golang.org/x/sys v0.17.0 // indirect
 )
 
